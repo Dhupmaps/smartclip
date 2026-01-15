@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\Dhup\Downloads\Youtube Scraper\backend\main.py", line 32, in process_video
+    info = get_video_metadata(request.url)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dhup\Downloads\Youtube Scraper\backend\downloader.py", line 46, in get_video_metadata
+    raise Exception("Video unavailable (yt-dlp blocked or invalid URL).")
+Exception: Video unavailable (yt-dlp blocked or invalid URL).
