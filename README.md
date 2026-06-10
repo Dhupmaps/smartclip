@@ -1,4 +1,4 @@
-🎬 SmartClip
+🎬 SmartClip:
 SmartClip is an intelligent video processing tool that automatically identifies viral-worthy moments from YouTube videos and converts them into vertical (9:16) clips suitable for TikTok, YouTube Shorts, and Instagram Reels.
 
 It combines AI-powered transcript analysis (using OpenAI GPT-4o) with YouTube's "Most Replayed" heatmap data to pinpoint the most engaging segments of a video.
